@@ -96,7 +96,7 @@ scripts/         build-ac-states.mjs（由检查报告汇总 ac-states.log）
 
 ## 8. 证据截图
 
-`docs/evidence/` 共 17 张：
+`docs/evidence/` 共 18 张：
 
 - `route-01-home.png` 至 `route-11-accessibility.png`：11 个路由的整页截图。
 - `ac4-skip-link-first-tab.png`：首次按 Tab 后「跳到主要内容」链接可见。
