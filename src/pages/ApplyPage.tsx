@@ -154,6 +154,7 @@ export function ApplyPage() {
             <div>
               {status === 'success' && reference ? (
                 <SuccessPanel
+                  id="apply-status"
                   title="入会申请已提交"
                   reference={reference}
                   panelRef={successRef}

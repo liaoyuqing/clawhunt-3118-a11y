@@ -13,7 +13,7 @@
 10. 按 Tab 直至「工位与办公」并按 Space → 焦点：booking-interest-0；实测：勾选关注方向
 11. 按 Tab 直至隐私说明勾选框并按 Space → 焦点：booking-consent；实测：勾选同意隐私说明
 12. 按 Tab 直至「提交预约」按钮 → 焦点：booking-submit；实测：焦点进入 #booking-submit
-13. 在提交按钮上按 Enter → 焦点：DIV:预约已提交受理编号：BK-202；实测：表单提交，焦点移动到状态区域
+13. 在提交按钮上按 Enter → 焦点：booking-status；实测：表单提交，焦点移动到状态区域
 
 最终状态：状态区域（role=status, aria-live=polite）显示「预约已提交」与受理编号 BK-2026-1001
 证据截图：ac2-booking-form-keyboard.png（键盘填写完成、焦点在提交按钮）、ac2-booking-submitted.png（提交成功状态区）

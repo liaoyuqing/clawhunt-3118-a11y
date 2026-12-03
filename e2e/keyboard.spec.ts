@@ -11,7 +11,8 @@ async function activeId(page: Page): Promise<string> {
     if (!active) {
       return 'none';
     }
-    return active.id || `${active.tagName}:${(active.textContent ?? '').trim().slice(0, 16)}`;
+    const text = (active.textContent ?? '').replace(/\s+/g, ' ').trim();
+    return active.id || `${active.tagName}:${text.slice(0, 40)}`;
   });
 }
 

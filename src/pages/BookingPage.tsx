@@ -174,6 +174,7 @@ export function BookingPage() {
             <div>
               {status === 'success' && reference ? (
                 <SuccessPanel
+                  id="booking-status"
                   title="预约已提交"
                   reference={reference}
                   panelRef={successRef}

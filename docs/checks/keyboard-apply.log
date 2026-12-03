@@ -11,7 +11,7 @@
 8. 按 Tab 直至企业简介 → 焦点：apply-intro；实测：焦点进入 #apply-intro
 9. 按 Tab 直至隐私说明勾选框并按 Space → 焦点：apply-consent；实测：勾选同意隐私说明
 10. 按 Tab 直至「提交申请」按钮 → 焦点：apply-submit；实测：焦点进入 #apply-submit
-11. 在提交按钮上按 Enter → 焦点：DIV:入会申请已提交受理编号：AP-2；实测：表单提交，焦点移动到状态区域
+11. 在提交按钮上按 Enter → 焦点：apply-status；实测：表单提交，焦点移动到状态区域
 
 最终状态：状态区域（role=status, aria-live=polite）显示「入会申请已提交」与受理编号 AP-2026-2001
 证据截图：ac2-apply-form-keyboard.png（键盘填写完成、焦点在提交按钮）、ac2-apply-submitted.png（提交成功状态区）
