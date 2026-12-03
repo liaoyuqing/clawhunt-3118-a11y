@@ -61,8 +61,11 @@ push('AC1', '边界：表单错误态', 'aria-invalid 与 aria-describedby 不�
 push('AC1', '边界：未知路由', '非 11 个受检路由时给出 404 页而不是空白页', '兜底路由渲染唯一 h1「页面不存在」，不参与 11 路由扫描统计', 'src/App.tsx');
 
 // AC2
-push('AC2', '参观预约全键盘提交', '不使用鼠标完成填写并提交成功', bookingSteps + ' 步键盘操作，' + (bookingDone ? '已生成受理编号' : '未生成受理编号'), 'docs/checks/keyboard-booking.log, docs/evidence/ac2-booking-form-keyboard.png, docs/evidence/ac2-booking-submitted.png');
-push('AC2', '入会申请全键盘提交', '不使用鼠标完成填写并提交成功', applySteps + ' 步键盘操作，' + (applyDone ? '已生成受理编号' : '未生成受理编号'), 'docs/checks/keyboard-apply.log, docs/evidence/ac2-apply-form-keyboard.png, docs/evidence/ac2-apply-submitted.png');
+push('AC2', '参观预约全键盘提交', '不使用鼠标完成填写并提交成功', bookingSteps + ' 步键盘操作，' + (bookingDone ? '已生成受理编号' : '未生成受理编号'), 'docs/checks/keyboard-booking.log, docs/checks/keyboard-video.log, docs/evidence/ac2-booking-keyboard.webm, docs/evidence/ac2-booking-form-keyboard.png, docs/evidence/ac2-booking-submitted.png');
+push('AC2', '入会申请全键盘提交', '不使用鼠标完成填写并提交成功', applySteps + ' 步键盘操作，' + (applyDone ? '已生成受理编号' : '未生成受理编号'), 'docs/checks/keyboard-apply.log, docs/checks/keyboard-video.log, docs/evidence/ac2-apply-keyboard.webm, docs/evidence/ac2-apply-form-keyboard.png, docs/evidence/ac2-apply-submitted.png');
+const videoLog = await readFile(new URL('keyboard-video.log', checksDir), 'utf8');
+const videoCount = (videoLog.match(/\.webm/g) ?? []).length;
+push('AC2', '键盘流程录屏', '参观预约与入会申请各有一段可播放的 webm 录屏', videoCount >= 2 ? 'docs/evidence 下 2 段 webm：ac2-booking-keyboard.webm 与 ac2-apply-keyboard.webm' : '录屏数量不足', 'docs/checks/keyboard-video.log, docs/evidence/ac2-booking-keyboard.webm, docs/evidence/ac2-apply-keyboard.webm');
 push('AC2', '提交结果播报', '状态区域带 role=status 与 aria-live=polite 且获得焦点', bookingStatusFocused && applyStatusFocused ? '两条流程的状态区域均带 aria-live="polite" 并在提交后获得焦点' : '未确认焦点移动', 'docs/checks/keyboard-booking.log, docs/checks/keyboard-apply.log');
 push('AC2', '错误汇总可被读屏播报', '提交失败时 role=alert 区域被聚焦', '两条表单的空提交均生成 role="alert" 汇总并获得焦点', 'src/test/forms.test.tsx');
 push('AC2', '边界：日期输入', '日期可纯键盘设置', '提供「选择明天」「选择本周六」按钮，键盘 Enter 即可填入日期，日期框另可手工输入', 'docs/checks/keyboard-booking.log, src/pages/BookingPage.tsx');

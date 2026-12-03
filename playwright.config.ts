@@ -21,6 +21,7 @@ export default defineConfig({
     locale: 'zh-CN',
     trace: 'off',
     screenshot: 'off',
+    video: { mode: 'off', size: { width: 960, height: 600 } },
   },
   webServer: {
     command: `npm run dev -- --host ${host} --port ${port} --strictPort`,

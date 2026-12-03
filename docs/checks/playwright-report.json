@@ -63,6 +63,13 @@
           "locale": "zh-CN",
           "trace": "off",
           "screenshot": "off",
+          "video": {
+            "mode": "off",
+            "size": {
+              "width": 960,
+              "height": 600
+            }
+          },
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
           "screen": {
             "width": 1920,
@@ -140,12 +147,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 26266,
+                  "duration": 20974,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T08:34:17.108Z",
+                  "startTime": "2026-12-03T16:16:53.318Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -192,12 +199,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5400,
+                  "duration": 4672,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T08:34:43.904Z",
+                  "startTime": "2026-12-03T16:17:14.939Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -217,6 +224,118 @@
           "id": "9abf67be62d153b4ed8c-57ccf6be68d591f7693f",
           "file": "axe.spec.ts",
           "line": 83,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "keyboard-ac2.spec.ts",
+      "file": "keyboard-ac2.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "只用键盘完成参观预约提交",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "E:\\AI接单\\Clawhunt-4\\delivery\\work\\3118\\repo\\e2e\\keyboard-ac2.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6865,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T16:17:59.200Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "E:\\AI接单\\Clawhunt-4\\delivery\\work\\3118\\repo\\e2e\\keyboard-ac2.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d47974d67043e88a75ff-104f65a1dfc2ccf0b710",
+          "file": "keyboard-ac2.spec.ts",
+          "line": 91,
+          "column": 1
+        },
+        {
+          "title": "只用键盘完成入会申请提交",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "E:\\AI接单\\Clawhunt-4\\delivery\\work\\3118\\repo\\e2e\\keyboard-ac2.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7276,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-03T16:18:06.582Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "E:\\AI接单\\Clawhunt-4\\delivery\\work\\3118\\repo\\e2e\\keyboard-ac2.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d47974d67043e88a75ff-7e1ca9794d092c043d3f",
+          "file": "keyboard-ac2.spec.ts",
+          "line": 195,
           "column": 1
         }
       ]
@@ -252,12 +371,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 12452,
+                  "duration": 9444,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T08:34:49.340Z",
+                  "startTime": "2026-12-03T16:17:19.637Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -276,111 +395,7 @@
           ],
           "id": "866d5cea7c69e902a1e2-2aaf81595eb03db7a3b8",
           "file": "keyboard.spec.ts",
-          "line": 33,
-          "column": 1
-        },
-        {
-          "title": "只用键盘完成参观预约提交",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 60000,
-              "annotations": [
-                {
-                  "type": "serial",
-                  "location": {
-                    "file": "E:\\AI接单\\Clawhunt-4\\delivery\\work\\3118\\repo\\e2e\\keyboard.spec.ts",
-                    "line": 0,
-                    "column": 0
-                  }
-                }
-              ],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 3809,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-03T08:35:01.814Z",
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "E:\\AI接单\\Clawhunt-4\\delivery\\work\\3118\\repo\\e2e\\keyboard.spec.ts",
-                        "line": 0,
-                        "column": 0
-                      }
-                    }
-                  ],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "866d5cea7c69e902a1e2-68b1ac9a79f56012df1f",
-          "file": "keyboard.spec.ts",
-          "line": 107,
-          "column": 1
-        },
-        {
-          "title": "只用键盘完成入会申请提交",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 60000,
-              "annotations": [
-                {
-                  "type": "serial",
-                  "location": {
-                    "file": "E:\\AI接单\\Clawhunt-4\\delivery\\work\\3118\\repo\\e2e\\keyboard.spec.ts",
-                    "line": 0,
-                    "column": 0
-                  }
-                }
-              ],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 3333,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-03T08:35:05.640Z",
-                  "annotations": [
-                    {
-                      "type": "serial",
-                      "location": {
-                        "file": "E:\\AI接单\\Clawhunt-4\\delivery\\work\\3118\\repo\\e2e\\keyboard.spec.ts",
-                        "line": 0,
-                        "column": 0
-                      }
-                    }
-                  ],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "866d5cea7c69e902a1e2-5ac3e86c432a0a1ffc89",
-          "file": "keyboard.spec.ts",
-          "line": 194,
+          "line": 10,
           "column": 1
         }
       ]
@@ -416,12 +431,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 8533,
+                  "duration": 9135,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T08:35:09.007Z",
+                  "startTime": "2026-12-03T16:17:29.108Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -468,12 +483,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 8912,
+                  "duration": 8930,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T08:35:17.551Z",
+                  "startTime": "2026-12-03T16:17:38.258Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -520,12 +535,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 10412,
+                  "duration": 10155,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T08:35:26.474Z",
+                  "startTime": "2026-12-03T16:17:47.202Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -552,8 +567,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-03T08:34:13.048Z",
-    "duration": 86868.159,
+    "startTime": "2026-12-03T16:16:50.452Z",
+    "duration": 85980.111,
     "expected": 8,
     "skipped": 0,
     "unexpected": 0,

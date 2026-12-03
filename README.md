@@ -94,9 +94,9 @@ scripts/         build-ac-states.mjs（由检查报告汇总 ac-states.log）
 单元测试 → 生产构建 → 端到端测试。端到端阶段会安装 chromium 并执行 axe 扫描，
 一旦 11 个路由出现 serious 或 critical 级违规，CI 立即失败。
 
-## 8. 证据截图
+## 8. 证据截图与录屏
 
-`docs/evidence/` 共 18 张：
+`docs/evidence/` 共 20 个文件（18 张 png + 2 段 webm）：
 
 - `route-01-home.png` 至 `route-11-accessibility.png`：11 个路由的整页截图。
 - `ac4-skip-link-first-tab.png`：首次按 Tab 后「跳到主要内容」链接可见。
@@ -104,5 +104,9 @@ scripts/         build-ac-states.mjs（由检查报告汇总 ac-states.log）
 - `ac2-booking-form-keyboard.png` / `ac2-booking-submitted.png`：参观预约键盘填写与提交成功。
 - `ac2-apply-form-keyboard.png` / `ac2-apply-submitted.png`：入会申请键盘填写与提交成功。
 - `ac-reflow-200-percent.png`：窄视口下正文不产生横向滚动。
+- `ac2-booking-keyboard.webm`：参观预约整段键盘操作录屏（约 6 秒，vp9，960x600）。
+- `ac2-apply-keyboard.webm`：入会申请整段键盘操作录屏（约 7 秒，vp9，960x600）。
 
-截图尺寸与耗时随机器不同而变化，可复现的判据以 `docs/checks/` 中的文本与 JSON 报告为准。
+录屏由 `e2e/keyboard-ac2.spec.ts` 录制（`test.use({ video: ... })`），每段对应的用例、录制时间、时长、末帧可见内容与逐步骤清单见 `docs/checks/keyboard-video.log`。
+
+截图尺寸、录屏码率与耗时随机器不同而变化，可复现的判据以 `docs/checks/` 中的文本与 JSON 报告为准。
