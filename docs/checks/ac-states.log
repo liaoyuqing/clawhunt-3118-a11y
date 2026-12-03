@@ -1,0 +1,32 @@
+AC | 状态项 | 期望 | 实测 | 证据文件
+AC1 | axe 扫描覆盖路由数 | 11 个路由全部扫描 | 11 个路由已扫描 | docs/checks/axe-report.json
+AC1 | serious 违规数 | 0 | 0 | docs/checks/axe-report.json
+AC1 | critical 违规数 | 0 | 0 | docs/checks/axe-report.json
+AC1 | 逐路由 serious+critical | 每个路由均为 0 | /=0 /spaces=0 /membership=0 /events=0 /resources=0 /news=0 /booking=0 /apply=0 /faq=0 /contact=0 /accessibility=0 | docs/checks/axe-report.json
+AC1 | 扫描规则集 | WCAG 2.1 AA 加最佳实践 | WCAG 2.1 AA (wcag2a, wcag2aa, wcag21a, wcag21aa) plus best-practice rules | docs/checks/axe-report.json
+AC1 | 扫描引擎 | 本地 axe-core，不调用远程服务 | @axe-core/playwright (axe-core local, no remote service) | docs/checks/axe-report.json
+AC1 | 反向对照：注入缺 alt 图片 | 基线 0 违规，注入后抓出 image-alt 且级别为 critical 或 serious | 基线 0 违规，注入后 1 违规，规则 image-alt，级别 critical，节点 1 | docs/checks/axe-negative-control.json
+AC1 | 边界：装饰性图形 | aria-hidden 的 svg 不进入可访问性树 | 品牌 svg 使用 aria-hidden="true" 与 focusable="false"，axe 未报 image-alt | src/components/SiteHeader.tsx, docs/checks/axe-report.json
+AC1 | 边界：表单错误态 | aria-invalid 与 aria-describedby 不触发结构违规 | 错误输入框使用 aria-invalid="true"，错误文本用 aria-describedby 关联，11 路由扫描 0 违规 | src/components/FormField.tsx, docs/checks/axe-report.json
+AC1 | 边界：未知路由 | 非 11 个受检路由时给出 404 页而不是空白页 | 兜底路由渲染唯一 h1「页面不存在」，不参与 11 路由扫描统计 | src/App.tsx
+AC2 | 参观预约全键盘提交 | 不使用鼠标完成填写并提交成功 | 13 步键盘操作，已生成受理编号 | docs/checks/keyboard-booking.log, docs/evidence/ac2-booking-form-keyboard.png, docs/evidence/ac2-booking-submitted.png
+AC2 | 入会申请全键盘提交 | 不使用鼠标完成填写并提交成功 | 11 步键盘操作，已生成受理编号 | docs/checks/keyboard-apply.log, docs/evidence/ac2-apply-form-keyboard.png, docs/evidence/ac2-apply-submitted.png
+AC2 | 提交结果播报 | 状态区域带 role=status 与 aria-live=polite 且获得焦点 | 两条流程的状态区域均带 aria-live="polite" 并在提交后获得焦点 | docs/checks/keyboard-booking.log, docs/checks/keyboard-apply.log
+AC2 | 错误汇总可被读屏播报 | 提交失败时 role=alert 区域被聚焦 | 两条表单的空提交均生成 role="alert" 汇总并获得焦点 | src/test/forms.test.tsx
+AC2 | 边界：日期输入 | 日期可纯键盘设置 | 提供「选择明天」「选择本周六」按钮，键盘 Enter 即可填入日期，日期框另可手工输入 | docs/checks/keyboard-booking.log, src/pages/BookingPage.tsx
+AC2 | 边界：单选与复选 | 单选可用方向键切换，复选可用空格勾选 | 会员类型用 ArrowDown 从 shared 切到 business，隐私说明与关注领域用 Space 勾选 | docs/checks/keyboard-apply.log, docs/checks/keyboard-booking.log
+AC2 | 边界：无效提交 | 必填未填时不发请求且给出可定位的错误 | 姓名、公司、手机号、邮箱、日期、时间段、人数、同意项均参与校验，错误摘要链接指向对应控件 id | src/test/forms.test.tsx
+AC3 | 每页 h1 数量 | 每个路由恰好 1 个 h1 | 11 个路由的 h1 数量均为 1 | docs/checks/heading-report.json
+AC3 | h1 文本 | 每页 h1 描述本页主题 | /「把办公室，变成产业连接的入口」；/spaces「空间与场地」；/membership「会员权益」；/events「活动日历」；/resources「产业资源」；/news「空间动态」；/booking「预约参观」；/apply「入会申请」；/faq「常见问题」；/contact「联系我们」；/accessibility「无障碍声明」 | docs/checks/heading-report.json
+AC3 | 标题层级 | 不跳级（相邻层级差不超过 1） | 11 个路由的标题序列均无跳级 | docs/checks/heading-report.json
+AC3 | 自动化测试覆盖 | 单元测试与端到端测试都断言 h1 数量 | src/test/routes.test.tsx 对 11 个路由断言 h1 数量为 1，e2e/structure.spec.ts 再次断言 | src/test/routes.test.tsx, e2e/structure.spec.ts
+AC3 | 边界：地标结构 | 每页同时具备 header、nav、main、footer | 11 个路由均为 header/nav/main/footer 四类地标 | docs/checks/heading-report.json
+AC3 | 边界：id 唯一性 | 同页不出现重复 id，避免 aria 引用指向错误元素 | 11 个路由的重复 id 数量均为 0 | docs/checks/heading-report.json
+AC3 | 边界：内容图片 | 每张内容图片都有替代文本 | 11 个路由缺少 alt 的图片数量均为 0 | docs/checks/heading-report.json
+AC4 | 首次 Tab 命中跳过链接 | 11 个路由按 1 次 Tab 都聚焦「跳到主要内容」 | 11 个路由首次 Tab 均命中 a.skip-link | docs/checks/keyboard-skip-link.log
+AC4 | 跳过链接目标 | 指向主内容区域 | href="#main-content"，回车后焦点进入 main#main-content | docs/checks/keyboard-skip-link.log, docs/evidence/ac4-skip-link-after-enter.png
+AC4 | 首次 Tab 可见性 | 链接在获得焦点时可见而非隐藏在屏幕外 | 跳转链接默认 translateY(-220%)，:focus 时 translateY(0) 并带 3 像素描边 | docs/evidence/ac4-skip-link-first-tab.png, src/styles/global.css
+AC4 | 自动化测试覆盖 | 单元测试与端到端测试都断言首个可聚焦元素 | src/test/routes.test.tsx 断言首个可聚焦元素是跳过链接，e2e/keyboard.spec.ts 逐路由实测焦点与可见性 | src/test/routes.test.tsx, e2e/keyboard.spec.ts
+AC4 | 边界：DOM 顺序 | 跳过链接是 body 的第一个可聚焦元素 | SkipLink 组件渲染在 header 之前，页面首个可聚焦元素即 a.skip-link | src/components/SkipLink.tsx
+AC4 | 边界：键盘跳转后可用性 | 回车后正文成为焦点起点，导航不再阻挡阅读 | 回车后 document.activeElement 为 main-content，main 带 tabindex="-1" | docs/checks/keyboard-skip-link.log
+AC4 | 边界：反向对照 | 移除跳转链接后该断言会失败 | e2e 用例对每个路由断言首次 Tab 焦点文本等于「跳到主要内容」，链接缺失或后置都会红 | e2e/keyboard.spec.ts

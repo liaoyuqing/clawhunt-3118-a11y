@@ -1,0 +1,11 @@
+1. 打开 / 后按 1 次 Tab → 焦点：a.skip-link「跳到主要内容」；实测：可见且 href=#main-content
+2. 打开 /spaces 后按 1 次 Tab → 焦点：a.skip-link「跳到主要内容」；实测：可见且 href=#main-content
+3. 打开 /membership 后按 1 次 Tab → 焦点：a.skip-link「跳到主要内容」；实测：可见且 href=#main-content
+4. 打开 /events 后按 1 次 Tab → 焦点：a.skip-link「跳到主要内容」；实测：可见且 href=#main-content
+5. 打开 /resources 后按 1 次 Tab → 焦点：a.skip-link「跳到主要内容」；实测：可见且 href=#main-content
+6. 打开 /news 后按 1 次 Tab → 焦点：a.skip-link「跳到主要内容」；实测：可见且 href=#main-content
+7. 打开 /booking 后按 1 次 Tab → 焦点：a.skip-link「跳到主要内容」；实测：可见且 href=#main-content
+8. 打开 /apply 后按 1 次 Tab → 焦点：a.skip-link「跳到主要内容」；实测：可见且 href=#main-content
+9. 打开 /faq 后按 1 次 Tab → 焦点：a.skip-link「跳到主要内容」；实测：可见且 href=#main-content
+10. 打开 /contact 后按 1 次 Tab → 焦点：a.skip-link「跳到主要内容」；实测：可见且 href=#main-content
+11. 打开 /accessibility 后按 1 次 Tab → 焦点：a.skip-link「跳到主要内容」；实测：可见且 href=#main-content

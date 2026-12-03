@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="长桌共享办公区内景示意">
+  <defs>
+    <linearGradient id="wall3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2ecdf"/>
+      <stop offset="1" stop-color="#e2d8c5"/>
+    </linearGradient>
+    <linearGradient id="win3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe4ea"/>
+      <stop offset="1" stop-color="#a9cbd6"/>
+    </linearGradient>
+    <linearGradient id="desk3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c69a68"/>
+      <stop offset="1" stop-color="#a97c4c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#wall3)"/>
+  <rect x="40" y="40" width="720" height="230" rx="6" fill="url(#win3)"/>
+  <g stroke="#f7f3e8" stroke-width="6" opacity="0.8">
+    <path d="M220 40v230M400 40v230M580 40v230M40 150h720"/>
+  </g>
+  <g fill="#7fa08d" opacity="0.85">
+    <path d="M0 270h800v18H0z"/>
+  </g>
+  <rect x="0" y="330" width="800" height="170" fill="#e7ddcb"/>
+  <rect x="60" y="300" width="680" height="26" rx="8" fill="url(#desk3)"/>
+  <g fill="#7c5a38">
+    <rect x="110" y="326" width="16" height="90"/>
+    <rect x="674" y="326" width="16" height="90"/>
+    <rect x="380" y="326" width="16" height="90"/>
+  </g>
+  <g fill="#2f4a44">
+    <rect x="150" y="240" width="86" height="60" rx="8"/>
+    <rect x="330" y="240" width="86" height="60" rx="8"/>
+    <rect x="510" y="240" width="86" height="60" rx="8"/>
+  </g>
+  <g fill="#f7f3e8" opacity="0.9">
+    <rect x="164" y="254" width="58" height="32" rx="3"/>
+    <rect x="344" y="254" width="58" height="32" rx="3"/>
+    <rect x="524" y="254" width="58" height="32" rx="3"/>
+  </g>
+  <g stroke="#8a6a44" stroke-width="4">
+    <path d="M193 300v-8M373 300v-8M553 300v-8"/>
+  </g>
+  <g fill="#f0c05a">
+    <circle cx="193" cy="228" r="16"/>
+    <circle cx="373" cy="228" r="16"/>
+    <circle cx="553" cy="228" r="16"/>
+  </g>
+  <g fill="#4f6d58">
+    <circle cx="720" cy="286" r="30"/>
+    <ellipse cx="700" cy="256" rx="16" ry="26" transform="rotate(-24 700 256)"/>
+    <ellipse cx="742" cy="258" rx="15" ry="24" transform="rotate(24 742 258)"/>
+  </g>
+  <rect x="708" y="308" width="24" height="34" rx="4" fill="#b08c60"/>
+</svg>

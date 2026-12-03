@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="屿台路演厅内景示意">
+  <defs>
+    <linearGradient id="stagebg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101f24"/>
+      <stop offset="1" stop-color="#1d3238"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f6d63"/>
+      <stop offset="1" stop-color="#0d4f46"/>
+    </linearGradient>
+    <linearGradient id="seat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3c5a52"/>
+      <stop offset="1" stop-color="#264039"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#stagebg)"/>
+  <rect x="120" y="48" width="560" height="240" rx="10" fill="url(#screen)"/>
+  <g fill="#e9f0e6" opacity="0.85">
+    <rect x="160" y="86" width="180" height="14" rx="7"/>
+    <rect x="160" y="116" width="280" height="10" rx="5" opacity="0.6"/>
+    <rect x="160" y="138" width="240" height="10" rx="5" opacity="0.6"/>
+  </g>
+  <g fill="#f0c05a">
+    <circle cx="540" cy="120" r="34" opacity="0.9"/>
+    <path d="M540 86v68M506 120h68" stroke="#f0c05a" stroke-width="4" opacity="0.5"/>
+  </g>
+  <g fill="#0a1518" opacity="0.6">
+    <rect x="80" y="300" width="640" height="200"/>
+  </g>
+  <g fill="url(#seat)">
+    <path d="M90 340h150v70H90z" rx="8"/>
+    <path d="M260 340h150v70H260z" rx="8"/>
+    <path d="M430 340h150v70H430z" rx="8"/>
+    <path d="M600 340h120v70H600z" rx="8"/>
+    <path d="M60 420h190v50H60z" rx="8"/>
+    <path d="M270 420h190v50H270z" rx="8"/>
+    <path d="M480 420h190v50H480z" rx="8"/>
+  </g>
+  <g stroke="#f0c05a" stroke-width="3" opacity="0.45">
+    <path d="M120 32v14M400 24v22M680 32v14"/>
+  </g>
+  <g fill="#f0c05a" opacity="0.5">
+    <circle cx="120" cy="26" r="6"/>
+    <circle cx="400" cy="18" r="6"/>
+    <circle cx="680" cy="26" r="6"/>
+  </g>
+</svg>

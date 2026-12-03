@@ -1,0 +1,288 @@
+{
+  "routesChecked": 11,
+  "routes": [
+    {
+      "route": "/",
+      "label": "首页",
+      "h1Count": 1,
+      "h1Text": "把办公室，变成产业连接的入口",
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "landmarks": [
+        "header",
+        "nav",
+        "main",
+        "footer"
+      ],
+      "duplicateIds": [],
+      "imagesMissingAlt": 0
+    },
+    {
+      "route": "/spaces",
+      "label": "空间与场地",
+      "h1Count": 1,
+      "h1Text": "空间与场地",
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "landmarks": [
+        "header",
+        "nav",
+        "main",
+        "footer"
+      ],
+      "duplicateIds": [],
+      "imagesMissingAlt": 0
+    },
+    {
+      "route": "/membership",
+      "label": "会员权益",
+      "h1Count": 1,
+      "h1Text": "会员权益",
+      "headingLevels": [
+        1,
+        2,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "landmarks": [
+        "header",
+        "nav",
+        "main",
+        "footer"
+      ],
+      "duplicateIds": [],
+      "imagesMissingAlt": 0
+    },
+    {
+      "route": "/events",
+      "label": "活动日历",
+      "h1Count": 1,
+      "h1Text": "活动日历",
+      "headingLevels": [
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "landmarks": [
+        "header",
+        "nav",
+        "main",
+        "footer"
+      ],
+      "duplicateIds": [],
+      "imagesMissingAlt": 0
+    },
+    {
+      "route": "/resources",
+      "label": "产业资源",
+      "h1Count": 1,
+      "h1Text": "产业资源",
+      "headingLevels": [
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "landmarks": [
+        "header",
+        "nav",
+        "main",
+        "footer"
+      ],
+      "duplicateIds": [],
+      "imagesMissingAlt": 0
+    },
+    {
+      "route": "/news",
+      "label": "空间动态",
+      "h1Count": 1,
+      "h1Text": "空间动态",
+      "headingLevels": [
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "landmarks": [
+        "header",
+        "nav",
+        "main",
+        "footer"
+      ],
+      "duplicateIds": [],
+      "imagesMissingAlt": 0
+    },
+    {
+      "route": "/booking",
+      "label": "预约参观",
+      "h1Count": 1,
+      "h1Text": "预约参观",
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2
+      ],
+      "landmarks": [
+        "header",
+        "nav",
+        "main",
+        "footer"
+      ],
+      "duplicateIds": [],
+      "imagesMissingAlt": 0
+    },
+    {
+      "route": "/apply",
+      "label": "入会申请",
+      "h1Count": 1,
+      "h1Text": "入会申请",
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2
+      ],
+      "landmarks": [
+        "header",
+        "nav",
+        "main",
+        "footer"
+      ],
+      "duplicateIds": [],
+      "imagesMissingAlt": 0
+    },
+    {
+      "route": "/faq",
+      "label": "常见问题",
+      "h1Count": 1,
+      "h1Text": "常见问题",
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "landmarks": [
+        "header",
+        "nav",
+        "main",
+        "footer"
+      ],
+      "duplicateIds": [],
+      "imagesMissingAlt": 0
+    },
+    {
+      "route": "/contact",
+      "label": "联系我们",
+      "h1Count": 1,
+      "h1Text": "联系我们",
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "landmarks": [
+        "header",
+        "nav",
+        "main",
+        "footer"
+      ],
+      "duplicateIds": [],
+      "imagesMissingAlt": 0
+    },
+    {
+      "route": "/accessibility",
+      "label": "无障碍声明",
+      "h1Count": 1,
+      "h1Text": "无障碍声明",
+      "headingLevels": [
+        1,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "landmarks": [
+        "header",
+        "nav",
+        "main",
+        "footer"
+      ],
+      "duplicateIds": [],
+      "imagesMissingAlt": 0
+    }
+  ]
+}

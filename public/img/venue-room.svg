@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="松间洽谈室内景示意">
+  <defs>
+    <linearGradient id="wall2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe6d4"/>
+      <stop offset="1" stop-color="#dccfb8"/>
+    </linearGradient>
+    <linearGradient id="floor2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9825a"/>
+      <stop offset="1" stop-color="#8a6744"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#wall2)"/>
+  <rect x="0" y="360" width="800" height="140" fill="url(#floor2)"/>
+  <rect x="80" y="70" width="240" height="170" rx="8" fill="#c9d8cc"/>
+  <circle cx="200" cy="150" r="52" fill="#7d9c86" opacity="0.8"/>
+  <path d="M150 200c30-40 70-40 100 0" stroke="#5f7f6b" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <rect x="500" y="80" width="180" height="120" rx="6" fill="#f7f3e8" stroke="#c2b49b" stroke-width="4"/>
+  <path d="M530 160l40-46 30 32 24-22 26 36" stroke="#a58a5f" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <circle cx="660" cy="300" r="56" fill="#6f8f78"/>
+  <g fill="#4f6d58">
+    <ellipse cx="628" cy="266" rx="26" ry="38" transform="rotate(-28 628 266)"/>
+    <ellipse cx="692" cy="270" rx="24" ry="36" transform="rotate(26 692 270)"/>
+    <ellipse cx="660" cy="244" rx="22" ry="40"/>
+  </g>
+  <rect x="644" y="300" width="32" height="66" rx="6" fill="#a77b4f"/>
+  <rect x="290" y="330" width="230" height="18" rx="9" fill="#f7f3e8"/>
+  <rect x="330" y="348" width="16" height="70" fill="#b08c60"/>
+  <rect x="464" y="348" width="16" height="70" fill="#b08c60"/>
+  <g fill="#38544a">
+    <rect x="250" y="276" width="60" height="70" rx="14"/>
+    <rect x="500" y="276" width="60" height="70" rx="14"/>
+    <rect x="352" y="254" width="56" height="66" rx="14"/>
+    <rect x="406" y="254" width="56" height="66" rx="14"/>
+  </g>
+  <g fill="#f7f3e8" opacity="0.8">
+    <rect x="262" y="266" width="36" height="10" rx="5"/>
+    <rect x="512" y="266" width="36" height="10" rx="5"/>
+    <rect x="362" y="244" width="36" height="10" rx="5"/>
+    <rect x="416" y="244" width="36" height="10" rx="5"/>
+  </g>
+  <g stroke="#c8a05a" stroke-width="4" opacity="0.7">
+    <path d="M400 60v40M120 250h560"/>
+  </g>
+  <circle cx="400" cy="108" r="18" fill="#e9c986"/>
+</svg>

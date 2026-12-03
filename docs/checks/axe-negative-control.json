@@ -1,0 +1,8 @@
+{
+  "scenario": "注入缺少 alt 属性的 img 元素后重新扫描",
+  "baselineViolations": 0,
+  "injectedViolations": 1,
+  "injectedRuleId": "image-alt",
+  "injectedImpact": "critical",
+  "injectedNodes": 1
+}

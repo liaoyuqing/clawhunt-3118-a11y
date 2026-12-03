@@ -1,0 +1,119 @@
+{
+  "generatedBy": "@axe-core/playwright (axe-core local, no remote service)",
+  "standard": "WCAG 2.1 AA (wcag2a, wcag2aa, wcag21a, wcag21aa) plus best-practice rules",
+  "routesScanned": 11,
+  "totalSerious": 0,
+  "totalCritical": 0,
+  "routes": [
+    {
+      "route": "/",
+      "label": "首页",
+      "violations": 0,
+      "serious": 0,
+      "critical": 0,
+      "moderate": 0,
+      "minor": 0,
+      "ruleIds": []
+    },
+    {
+      "route": "/spaces",
+      "label": "空间与场地",
+      "violations": 0,
+      "serious": 0,
+      "critical": 0,
+      "moderate": 0,
+      "minor": 0,
+      "ruleIds": []
+    },
+    {
+      "route": "/membership",
+      "label": "会员权益",
+      "violations": 0,
+      "serious": 0,
+      "critical": 0,
+      "moderate": 0,
+      "minor": 0,
+      "ruleIds": []
+    },
+    {
+      "route": "/events",
+      "label": "活动日历",
+      "violations": 0,
+      "serious": 0,
+      "critical": 0,
+      "moderate": 0,
+      "minor": 0,
+      "ruleIds": []
+    },
+    {
+      "route": "/resources",
+      "label": "产业资源",
+      "violations": 0,
+      "serious": 0,
+      "critical": 0,
+      "moderate": 0,
+      "minor": 0,
+      "ruleIds": []
+    },
+    {
+      "route": "/news",
+      "label": "空间动态",
+      "violations": 0,
+      "serious": 0,
+      "critical": 0,
+      "moderate": 0,
+      "minor": 0,
+      "ruleIds": []
+    },
+    {
+      "route": "/booking",
+      "label": "预约参观",
+      "violations": 0,
+      "serious": 0,
+      "critical": 0,
+      "moderate": 0,
+      "minor": 0,
+      "ruleIds": []
+    },
+    {
+      "route": "/apply",
+      "label": "入会申请",
+      "violations": 0,
+      "serious": 0,
+      "critical": 0,
+      "moderate": 0,
+      "minor": 0,
+      "ruleIds": []
+    },
+    {
+      "route": "/faq",
+      "label": "常见问题",
+      "violations": 0,
+      "serious": 0,
+      "critical": 0,
+      "moderate": 0,
+      "minor": 0,
+      "ruleIds": []
+    },
+    {
+      "route": "/contact",
+      "label": "联系我们",
+      "violations": 0,
+      "serious": 0,
+      "critical": 0,
+      "moderate": 0,
+      "minor": 0,
+      "ruleIds": []
+    },
+    {
+      "route": "/accessibility",
+      "label": "无障碍声明",
+      "violations": 0,
+      "serious": 0,
+      "critical": 0,
+      "moderate": 0,
+      "minor": 0,
+      "ruleIds": []
+    }
+  ]
+}

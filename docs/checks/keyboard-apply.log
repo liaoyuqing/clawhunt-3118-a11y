@@ -1,0 +1,17 @@
+流程：入会申请（仅键盘操作，未使用鼠标点击）
+入口：/apply 表单
+
+1. 从页面开头按 Tab 直至公司名称 → 焦点：apply-company；实测：焦点进入 #apply-company
+2. 按 Tab 直至联系人 → 焦点：apply-contact；实测：焦点进入 #apply-contact
+3. 按 Tab 直至职位 → 焦点：apply-role；实测：焦点进入 #apply-role
+4. 按 Tab 直至手机号 → 焦点：apply-phone；实测：焦点进入 #apply-phone
+5. 按 Tab 直至邮箱 → 焦点：apply-email；实测：焦点进入 #apply-email
+6. 按 Tab 直至会员类型单选并按 ArrowDown → 焦点：apply-tier-business；实测：选中企业会员（radio 值 business）
+7. 按 Tab 直至「供应链协同」并按 Space → 焦点：apply-field-0；实测：勾选关注领域
+8. 按 Tab 直至企业简介 → 焦点：apply-intro；实测：焦点进入 #apply-intro
+9. 按 Tab 直至隐私说明勾选框并按 Space → 焦点：apply-consent；实测：勾选同意隐私说明
+10. 按 Tab 直至「提交申请」按钮 → 焦点：apply-submit；实测：焦点进入 #apply-submit
+11. 在提交按钮上按 Enter → 焦点：DIV:入会申请已提交受理编号：AP-2；实测：表单提交，焦点移动到状态区域
+
+最终状态：状态区域（role=status, aria-live=polite）显示「入会申请已提交」与受理编号 AP-2026-2001
+证据截图：ac2-apply-form-keyboard.png（键盘填写完成、焦点在提交按钮）、ac2-apply-submitted.png（提交成功状态区）
