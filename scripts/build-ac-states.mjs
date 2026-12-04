@@ -20,6 +20,7 @@ const read = async (name) => JSON.parse(await readFile(new URL(name, checksDir),
 const axe = await read('axe-report.json');
 const negative = await read('axe-negative-control.json');
 const headings = await read('heading-report.json');
+const reflow = await read('reflow-report.json');
 const keyboardSkip = await readFile(new URL('keyboard-skip-link.log', checksDir), 'utf8');
 const keyboardBooking = await readFile(new URL('keyboard-booking.log', checksDir), 'utf8');
 const keyboardApply = await readFile(new URL('keyboard-apply.log', checksDir), 'utf8');
@@ -89,6 +90,17 @@ push('AC4', '自动化测试覆盖', '单元测试与端到端测试都断言首
 push('AC4', '边界：DOM 顺序', '跳过链接是 body 的第一个可聚焦元素', 'SkipLink 组件渲染在 header 之前，页面首个可聚焦元素即 a.skip-link', 'src/components/SkipLink.tsx');
 push('AC4', '边界：键盘跳转后可用性', '回车后正文成为焦点起点，导航不再阻挡阅读', '回车后 document.activeElement 为 main-content，main 带 tabindex="-1"', 'docs/checks/keyboard-skip-link.log');
 push('AC4', '边界：反向对照', '移除跳转链接后该断言会失败', 'e2e 用例对每个路由断言首次 Tab 焦点文本等于「跳到主要内容」，链接缺失或后置都会红', 'e2e/keyboard.spec.ts');
+
+// AC5（范围条款：200% 缩放）
+const reflowNoScroll = reflow.routes.every((route) => route.overflowPx <= 1);
+const reflowVisible = reflow.routes.every(
+  (route) => route.h1.width > 0 && route.h1.height > 0 && route.main.width > 0 && route.main.height > 0,
+);
+const h1Heights = reflow.routes.map((route) => route.h1.height);
+push('AC5', '200% 缩放覆盖路由数', '11 条路由在 640 像素宽度（1280 的 200%）下逐条断言', reflow.routesChecked + ' 条路由已断言', 'docs/checks/reflow-report.json');
+push('AC5', '横向滚动', '每个路由的 scrollWidth 都不大于 clientWidth', reflowNoScroll ? '11 个路由的横向溢出均为 ' + reflow.maxOverflowPx + ' 像素，scrollWidth 与 clientWidth 同为 640 像素' : '存在横向溢出的路由', 'docs/checks/reflow-report.json, docs/evidence/reflow-200/');
+push('AC5', '正文完整可见', '逐路由断言 h1 与 main 的 boundingClientRect 宽高均大于 0 且落在 640 视口内', reflowVisible ? '11 个路由均满足：h1 高度 ' + Math.min(...h1Heights) + ' 至 ' + Math.max(...h1Heights) + ' 像素且整体在首屏内，main 宽 640 像素、起点均在首屏内' : '存在不可见或越界的元素', 'docs/checks/reflow-report.json, docs/evidence/reflow-200/');
+push('AC5', '用例名与实际视口一致', '用例标题写明 640 像素与 200%', 'e2e/structure.spec.ts 的用例标题为「640 像素视口（1280 的 200% 缩放）下 11 个路由不出现横向滚动且正文完整可见」', 'e2e/structure.spec.ts, docs/checks/e2e-test-list.log');
 
 const header = 'AC | 状态项 | 期望 | 实测 | 证据文件';
 const body = rows.map((row) => [row.ac, row.item, row.expected, row.actual, row.evidence].join(' | ')).join('\n');

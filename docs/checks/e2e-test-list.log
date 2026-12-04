@@ -2,7 +2,7 @@
 
 生成命令：npx playwright test --list --reporter=list
 退出码：0
-总用例数：8 条，分布在 4 个 spec 文件
+总用例数：9 条，分布在 4 个 spec 文件
 
 ```
 Listing tests:
@@ -11,11 +11,12 @@ Listing tests:
   [chromium] › keyboard-ac2.spec.ts:91:1 › 只用键盘完成参观预约提交
   [chromium] › keyboard-ac2.spec.ts:195:1 › 只用键盘完成入会申请提交
   [chromium] › keyboard.spec.ts:10:1 › 首次按 Tab 出现「跳到主要内容」链接，11 个路由全部命中
-  [chromium] › structure.spec.ts:9:1 › 每个页面恰好 1 个 h1，且标题层级不跳级
-  [chromium] › structure.spec.ts:71:1 › 缩放到 200% 与 320 像素视口不出现横向滚动
-  [chromium] › structure.spec.ts:98:1 › 11 个路由的截图证据
-Total: 8 tests in 4 files
-# Total: 8 tests in 4 files
+  [chromium] › structure.spec.ts:10:1 › 每个页面恰好 1 个 h1，且标题层级不跳级
+  [chromium] › structure.spec.ts:72:1 › 1280 像素视口（100% 缩放）下 11 个路由不出现横向滚动
+  [chromium] › structure.spec.ts:91:1 › 640 像素视口（1280 的 200% 缩放）下 11 个路由不出现横向滚动且正文完整可见
+  [chromium] › structure.spec.ts:219:1 › 11 个路由的截图证据
+Total: 9 tests in 4 files
+# Total: 9 tests in 4 files
 ```
 
 说明：每条用例标题即源码里的 test(...) 标题，未做改写；与 SOLUTION.md 的 A.2 第 7 步逐条一一对应。

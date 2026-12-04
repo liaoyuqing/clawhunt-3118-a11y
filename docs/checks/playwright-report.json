@@ -147,12 +147,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 20974,
+                  "duration": 27910,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T16:16:53.318Z",
+                  "startTime": "2026-12-04T14:58:01.901Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -199,12 +199,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4672,
+                  "duration": 5401,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T16:17:14.939Z",
+                  "startTime": "2026-12-04T14:58:30.524Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -259,12 +259,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 6865,
+                  "duration": 13253,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T16:17:59.200Z",
+                  "startTime": "2026-12-04T14:59:41.152Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -311,12 +311,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 7276,
+                  "duration": 7637,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T16:18:06.582Z",
+                  "startTime": "2026-12-04T14:59:55.436Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -371,12 +371,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 9444,
+                  "duration": 11358,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T16:17:19.637Z",
+                  "startTime": "2026-12-04T14:58:35.974Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -431,12 +431,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 9135,
+                  "duration": 9066,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T16:17:29.108Z",
+                  "startTime": "2026-12-04T14:58:47.401Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -455,11 +455,11 @@
           ],
           "id": "15cbc0a9e470f55a69d6-2329a1ea2a32f01843d7",
           "file": "structure.spec.ts",
-          "line": 9,
+          "line": 10,
           "column": 1
         },
         {
-          "title": "缩放到 200% 与 320 像素视口不出现横向滚动",
+          "title": "1280 像素视口（100% 缩放）下 11 个路由不出现横向滚动",
           "ok": true,
           "tags": [],
           "tests": [
@@ -483,12 +483,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 8930,
+                  "duration": 8523,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T16:17:38.258Z",
+                  "startTime": "2026-12-04T14:58:56.488Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -505,9 +505,61 @@
               "status": "expected"
             }
           ],
-          "id": "15cbc0a9e470f55a69d6-9e128a5ba8a4ea58a731",
+          "id": "15cbc0a9e470f55a69d6-62c0a7750ab64b25c47d",
           "file": "structure.spec.ts",
-          "line": 71,
+          "line": 72,
+          "column": 1
+        },
+        {
+          "title": "640 像素视口（1280 的 200% 缩放）下 11 个路由不出现横向滚动且正文完整可见",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "E:\\AI接单\\Clawhunt-4\\delivery\\work\\3118\\repo\\e2e\\structure.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12441,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T14:59:05.029Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "E:\\AI接单\\Clawhunt-4\\delivery\\work\\3118\\repo\\e2e\\structure.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "15cbc0a9e470f55a69d6-241ffa939b4a953f2d59",
+          "file": "structure.spec.ts",
+          "line": 91,
           "column": 1
         },
         {
@@ -535,12 +587,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 10155,
+                  "duration": 17454,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-03T16:17:47.202Z",
+                  "startTime": "2026-12-04T14:59:17.496Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -559,7 +611,7 @@
           ],
           "id": "15cbc0a9e470f55a69d6-7ec1b4f60801000dcb24",
           "file": "structure.spec.ts",
-          "line": 98,
+          "line": 219,
           "column": 1
         }
       ]
@@ -567,9 +619,9 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-03T16:16:50.452Z",
-    "duration": 85980.111,
-    "expected": 8,
+    "startTime": "2026-12-04T14:57:57.555Z",
+    "duration": 131533.32200000001,
+    "expected": 9,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0

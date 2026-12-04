@@ -1,0 +1,300 @@
+{
+  "requirement": "页面缩放到 200% 时内容不丢失、不需横向滚动阅读正文",
+  "derivation": "1280 CSS 像素宽的版式在 200% 缩放下的布局视口宽度为 640 CSS 像素",
+  "viewport": {
+    "width": 640,
+    "height": 900
+  },
+  "routesChecked": 11,
+  "allNoHorizontalScroll": true,
+  "allContentVisible": true,
+  "maxOverflowPx": 0,
+  "routes": [
+    {
+      "route": "/",
+      "label": "首页",
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "clientWidth": 640,
+      "overflowPx": 0,
+      "h1": {
+        "width": 341.5625,
+        "height": 80,
+        "top": 242.203125,
+        "left": 20,
+        "right": 361.5625,
+        "bottom": 322.203125
+      },
+      "main": {
+        "width": 640,
+        "height": 5297.765625,
+        "top": 156.765625,
+        "left": 0,
+        "right": 640,
+        "bottom": 5454.53125
+      },
+      "mainTextLength": 1263,
+      "screenshot": "docs/evidence/reflow-200/reflow-200-route-01-home.png"
+    },
+    {
+      "route": "/spaces",
+      "label": "空间与场地",
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "clientWidth": 640,
+      "overflowPx": 0,
+      "h1": {
+        "width": 600,
+        "height": 40,
+        "top": 234.515625,
+        "left": 20,
+        "right": 620,
+        "bottom": 274.515625
+      },
+      "main": {
+        "width": 640,
+        "height": 2346.015625,
+        "top": 156.765625,
+        "left": 0,
+        "right": 640,
+        "bottom": 2502.78125
+      },
+      "mainTextLength": 527,
+      "screenshot": "docs/evidence/reflow-200/reflow-200-route-02-spaces.png"
+    },
+    {
+      "route": "/membership",
+      "label": "会员权益",
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "clientWidth": 640,
+      "overflowPx": 0,
+      "h1": {
+        "width": 600,
+        "height": 40,
+        "top": 234.515625,
+        "left": 20,
+        "right": 620,
+        "bottom": 274.515625
+      },
+      "main": {
+        "width": 640,
+        "height": 1831.453125,
+        "top": 156.765625,
+        "left": 0,
+        "right": 640,
+        "bottom": 1988.21875
+      },
+      "mainTextLength": 532,
+      "screenshot": "docs/evidence/reflow-200/reflow-200-route-03-membership.png"
+    },
+    {
+      "route": "/events",
+      "label": "活动日历",
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "clientWidth": 640,
+      "overflowPx": 0,
+      "h1": {
+        "width": 600,
+        "height": 40,
+        "top": 234.515625,
+        "left": 20,
+        "right": 620,
+        "bottom": 274.515625
+      },
+      "main": {
+        "width": 640,
+        "height": 1477.90625,
+        "top": 156.765625,
+        "left": 0,
+        "right": 640,
+        "bottom": 1634.671875
+      },
+      "mainTextLength": 600,
+      "screenshot": "docs/evidence/reflow-200/reflow-200-route-04-events.png"
+    },
+    {
+      "route": "/resources",
+      "label": "产业资源",
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "clientWidth": 640,
+      "overflowPx": 0,
+      "h1": {
+        "width": 600,
+        "height": 40,
+        "top": 234.515625,
+        "left": 20,
+        "right": 620,
+        "bottom": 274.515625
+      },
+      "main": {
+        "width": 640,
+        "height": 1492.328125,
+        "top": 156.765625,
+        "left": 0,
+        "right": 640,
+        "bottom": 1649.09375
+      },
+      "mainTextLength": 493,
+      "screenshot": "docs/evidence/reflow-200/reflow-200-route-05-resources.png"
+    },
+    {
+      "route": "/news",
+      "label": "空间动态",
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "clientWidth": 640,
+      "overflowPx": 0,
+      "h1": {
+        "width": 600,
+        "height": 40,
+        "top": 234.515625,
+        "left": 20,
+        "right": 620,
+        "bottom": 274.515625
+      },
+      "main": {
+        "width": 640,
+        "height": 1006.625,
+        "top": 156.765625,
+        "left": 0,
+        "right": 640,
+        "bottom": 1163.390625
+      },
+      "mainTextLength": 342,
+      "screenshot": "docs/evidence/reflow-200/reflow-200-route-06-news.png"
+    },
+    {
+      "route": "/booking",
+      "label": "预约参观",
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "clientWidth": 640,
+      "overflowPx": 0,
+      "h1": {
+        "width": 600,
+        "height": 40,
+        "top": 234.515625,
+        "left": 20,
+        "right": 620,
+        "bottom": 274.515625
+      },
+      "main": {
+        "width": 640,
+        "height": 2279.484375,
+        "top": 156.765625,
+        "left": 0,
+        "right": 640,
+        "bottom": 2436.25
+      },
+      "mainTextLength": 602,
+      "screenshot": "docs/evidence/reflow-200/reflow-200-route-07-booking.png"
+    },
+    {
+      "route": "/apply",
+      "label": "入会申请",
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "clientWidth": 640,
+      "overflowPx": 0,
+      "h1": {
+        "width": 600,
+        "height": 40,
+        "top": 234.515625,
+        "left": 20,
+        "right": 620,
+        "bottom": 274.515625
+      },
+      "main": {
+        "width": 640,
+        "height": 2129.015625,
+        "top": 156.765625,
+        "left": 0,
+        "right": 640,
+        "bottom": 2285.78125
+      },
+      "mainTextLength": 581,
+      "screenshot": "docs/evidence/reflow-200/reflow-200-route-08-apply.png"
+    },
+    {
+      "route": "/faq",
+      "label": "常见问题",
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "clientWidth": 640,
+      "overflowPx": 0,
+      "h1": {
+        "width": 600,
+        "height": 40,
+        "top": 234.515625,
+        "left": 20,
+        "right": 620,
+        "bottom": 274.515625
+      },
+      "main": {
+        "width": 640,
+        "height": 986.84375,
+        "top": 156.765625,
+        "left": 0,
+        "right": 640,
+        "bottom": 1143.609375
+      },
+      "mainTextLength": 232,
+      "screenshot": "docs/evidence/reflow-200/reflow-200-route-09-faq.png"
+    },
+    {
+      "route": "/contact",
+      "label": "联系我们",
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "clientWidth": 640,
+      "overflowPx": 0,
+      "h1": {
+        "width": 600,
+        "height": 40,
+        "top": 234.515625,
+        "left": 20,
+        "right": 620,
+        "bottom": 274.515625
+      },
+      "main": {
+        "width": 640,
+        "height": 1048.0625,
+        "top": 156.765625,
+        "left": 0,
+        "right": 640,
+        "bottom": 1204.828125
+      },
+      "mainTextLength": 440,
+      "screenshot": "docs/evidence/reflow-200/reflow-200-route-10-contact.png"
+    },
+    {
+      "route": "/accessibility",
+      "label": "无障碍声明",
+      "viewportWidth": 640,
+      "scrollWidth": 640,
+      "clientWidth": 640,
+      "overflowPx": 0,
+      "h1": {
+        "width": 600,
+        "height": 40,
+        "top": 234.515625,
+        "left": 20,
+        "right": 620,
+        "bottom": 274.515625
+      },
+      "main": {
+        "width": 640,
+        "height": 1749.59375,
+        "top": 156.765625,
+        "left": 0,
+        "right": 640,
+        "bottom": 1906.359375
+      },
+      "mainTextLength": 795,
+      "screenshot": "docs/evidence/reflow-200/reflow-200-route-11-accessibility.png"
+    }
+  ]
+}

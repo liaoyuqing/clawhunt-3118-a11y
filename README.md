@@ -46,7 +46,7 @@ src/
   pages/         11 个路由对应的页面组件 + 404 兜底
   styles/        global.css（设计令牌与全部样式，含对比度配对）
   test/          Vitest 单元测试
-e2e/             axe.spec.ts、keyboard.spec.ts、structure.spec.ts
+e2e/             axe.spec.ts、keyboard.spec.ts、keyboard-ac2.spec.ts、structure.spec.ts
 public/img/      4 张自绘 SVG 场地插画
 docs/evidence/   截图证据
 docs/checks/     机器可读检查报告与人工键盘走查记录
@@ -71,7 +71,7 @@ scripts/         build-ac-states.mjs（由检查报告汇总 ac-states.log）
 - 提交结果使用 `role="status"` 与 `aria-live="polite"` 播报，并在提交后获得焦点。
 - 内容图片提供描述性替代文本；纯装饰的图形使用 `aria-hidden="true"` 与空的替代文本。
 - 正文文字对比度不低于 4.5:1，大字与交互控件边界不低于 3:1，配对值由单元测试按 WCAG 公式计算。
-- 页面在 200% 缩放与 320 像素宽视口下不产生横向滚动。
+- 页面在 200% 缩放下不产生横向滚动，正文也不丢失：`e2e/structure.spec.ts` 把 1280 CSS 像素宽的版式按 200% 缩放折算成 640 像素宽的布局视口，对 11 个路由逐条断言 `scrollWidth <= clientWidth`、`main` 内部不横向溢出，并断言 `h1` 与 `main` 的 `boundingClientRect` 宽高均大于 0、横向不越出 640 视口、`h1` 整体落在首屏内；实测横向溢出 0 像素，明细见 `docs/checks/reflow-report.json`。
 
 ## 6. 自动化检查与证据
 
@@ -80,6 +80,7 @@ scripts/         build-ac-states.mjs（由检查报告汇总 ac-states.log）
 | axe 扫描 11 个路由 | `npm run axe` | `docs/checks/axe-report.json` |
 | axe 反向对照 | `npm run axe` | `docs/checks/axe-negative-control.json` |
 | 标题与地标结构 | `npm run test:e2e` | `docs/checks/heading-report.json` |
+| 200% 缩放重排（640 像素视口，11 个路由） | `npm run test:e2e` | `docs/checks/reflow-report.json` |
 | 首次 Tab 跳过链接 | `npm run test:e2e` | `docs/checks/keyboard-skip-link.log` |
 | 参观预约键盘走查 | `npm run test:e2e` | `docs/checks/keyboard-booking.log` |
 | 入会申请键盘走查 | `npm run test:e2e` | `docs/checks/keyboard-apply.log` |
@@ -96,14 +97,14 @@ scripts/         build-ac-states.mjs（由检查报告汇总 ac-states.log）
 
 ## 8. 证据截图与录屏
 
-`docs/evidence/` 共 20 个文件（18 张 png + 2 段 webm）：
+`docs/evidence/` 共 30 个文件（28 张 png + 2 段 webm）：
 
 - `route-01-home.png` 至 `route-11-accessibility.png`：11 个路由的整页截图。
 - `ac4-skip-link-first-tab.png`：首次按 Tab 后「跳到主要内容」链接可见。
 - `ac4-skip-link-after-enter.png`：回车后焦点进入主内容区域。
 - `ac2-booking-form-keyboard.png` / `ac2-booking-submitted.png`：参观预约键盘填写与提交成功。
 - `ac2-apply-form-keyboard.png` / `ac2-apply-submitted.png`：入会申请键盘填写与提交成功。
-- `ac-reflow-200-percent.png`：窄视口下正文不产生横向滚动。
+- `reflow-200/reflow-200-route-01-home.png` 至 `reflow-200/reflow-200-route-11-accessibility.png`：11 个路由在 640 像素宽视口（1280 的 200% 缩放、整页高度）下的截图，逐张对应 `docs/checks/reflow-report.json` 中同路由的 `scrollWidth`、`h1` 与 `main` 矩形实测值。
 - `ac2-booking-keyboard.webm`：参观预约整段键盘操作录屏（约 6 秒，vp9，960x600）。
 - `ac2-apply-keyboard.webm`：入会申请整段键盘操作录屏（约 7 秒，vp9，960x600）。
 
